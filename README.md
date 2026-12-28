@@ -22,4 +22,5 @@ Daily Magic card prices for KAIKATA, a free, non-commercial browser extension. N
   an article that names a possible reason. The timing fits, but that is no proof. It is replaced every day.
 - `play.json` holds how many published tournament decks of the last 12 months play a card, per format, by Scryfall's oracle ID,
   and the day of the next Standard rotation. Totals only. It changes about once a week.
+- `sold.json` says how every printing was sold (boosters, a deck, a special product), made from MTGJSON, see the notice above.
 - Published price files (`.bin.gz`) are never changed.
